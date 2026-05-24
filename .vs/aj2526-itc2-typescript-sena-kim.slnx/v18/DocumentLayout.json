@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Thomasmore\\semester_2\\It_challenges2\\Typescript\\aj2526-itc2-typescript-sena-kim\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Thomasmore\\semester_2\\It_challenges2\\Typescript\\aj2526-itc2-typescript-sena-kim\\unit_tests\\question.test.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:unit_tests\\question.test.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Thomasmore\\semester_2\\It_challenges2\\Typescript\\aj2526-itc2-typescript-sena-kim\\unit_tests\\player.test.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:unit_tests\\player.test.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Thomasmore\\semester_2\\It_challenges2\\Typescript\\aj2526-itc2-typescript-sena-kim\\src\\services\\QuestionService.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\services\\QuestionService.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Thomasmore\\semester_2\\It_challenges2\\Typescript\\aj2526-itc2-typescript-sena-kim\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuestionService.ts",
+              "DocumentMoniker": "C:\\Thomasmore\\semester_2\\It_challenges2\\Typescript\\aj2526-itc2-typescript-sena-kim\\src\\services\\QuestionService.ts",
+              "RelativeDocumentMoniker": "src\\services\\QuestionService.ts",
+              "ToolTip": "C:\\Thomasmore\\semester_2\\It_challenges2\\Typescript\\aj2526-itc2-typescript-sena-kim\\src\\services\\QuestionService.ts",
+              "RelativeToolTip": "src\\services\\QuestionService.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwA4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-05-20T07:04:58.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Thomasmore\\semester_2\\It_challenges2\\Typescript\\aj2526-itc2-typescript-sena-kim\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Thomasmore\\semester_2\\It_challenges2\\Typescript\\aj2526-itc2-typescript-sena-kim\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAiwFYAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-20T06:45:11.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "player.test.ts",
+              "DocumentMoniker": "C:\\Thomasmore\\semester_2\\It_challenges2\\Typescript\\aj2526-itc2-typescript-sena-kim\\unit_tests\\player.test.ts",
+              "RelativeDocumentMoniker": "unit_tests\\player.test.ts",
+              "ToolTip": "C:\\Thomasmore\\semester_2\\It_challenges2\\Typescript\\aj2526-itc2-typescript-sena-kim\\unit_tests\\player.test.ts",
+              "RelativeToolTip": "unit_tests\\player.test.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-05-20T06:45:00.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "question.test.ts",
+              "DocumentMoniker": "C:\\Thomasmore\\semester_2\\It_challenges2\\Typescript\\aj2526-itc2-typescript-sena-kim\\unit_tests\\question.test.ts",
+              "RelativeDocumentMoniker": "unit_tests\\question.test.ts",
+              "ToolTip": "C:\\Thomasmore\\semester_2\\It_challenges2\\Typescript\\aj2526-itc2-typescript-sena-kim\\unit_tests\\question.test.ts",
+              "RelativeToolTip": "unit_tests\\question.test.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-05-20T06:44:56.468Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
